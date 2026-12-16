@@ -23,7 +23,7 @@ public class TicketController {
     @GetMapping("/list")
     public List<Ticket> listTickets() {
         return service.listAll();
-    }
+    }   
 
     @GetMapping("/{id}")
     public Ticket getTicketById(@PathVariable("id") long id) {
